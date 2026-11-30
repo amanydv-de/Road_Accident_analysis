@@ -11,7 +11,7 @@ The objective is to identify patterns in road accidents and transform raw data i
 
 ## 📸 Dashboard Preview
 
-![Road Accident Analysis Dashboard](images/road_accident_dashboard.png)
+![Road Accident Analysis Dashboard](road_analysis.png)
 
 ---
 
