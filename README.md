@@ -122,7 +122,7 @@ pie showData
 
 ---
 
-## 💡 Business Conclusion
+## 💡 Conclusion
 
 The analysis shows a notable decrease in recorded road accidents and casualties in 2022 compared with 2021. Fatal casualties experienced the largest percentage reduction among the severity categories.
 
@@ -166,24 +166,6 @@ These findings provide descriptive insights into road accident patterns and can 
 - Dashboard Screenshot (.png)
 - README.md
 
----
-
-## ⚠️ Limitations
-
-- The analysis focuses on absolute casualty counts rather than exposure-adjusted risk.
-- Traffic volume and distance travelled were not incorporated.
-- Missing values in certain dataset columns may limit some analyses.
-- Correlation and causation cannot be established from descriptive analysis alone.
-
----
-
-## 🚀 Future Improvements
-
-- Perform deeper analysis using SQL.
-- Create accident severity prediction models using Python.
-- Analyze accident risk using traffic volume data.
-- Build advanced time-series analysis.
-- Develop additional KPIs for road safety monitoring.
 
 ---
 
